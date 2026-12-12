@@ -148,7 +148,7 @@ function loop(timestamp) {
   if (!currentLevel) return;
   const dt = Math.min((timestamp - last) / 1000 || 0, 0.032); last = timestamp;
   if (launched && !won) {
-    bird.vy += 680 * dt; bird.x += bird.vx * dt; bird.y += bird.vy * dt;
+    bird.vy += 480 * dt; bird.x += bird.vx * dt; bird.y += bird.vy * dt;
     bird.vx *= Math.pow(0.995, dt * 60);
     if (bird.y + bird.r > 385) { bird.y = 385 - bird.r; bird.vy *= -0.32; bird.vx *= 0.78; }
     if (bird.x > 920 || bird.y > 470) finishBird();
@@ -224,7 +224,7 @@ canvas.addEventListener('pointerup', () => {
   dragging = false;
   const dx = 150 - bird.x, dy = 300 - bird.y;
   if (Math.hypot(dx, dy) > 8) {
-    launched = true; bird.vx = dx * 5.8; bird.vy = dy * 5.8; $('hint').textContent = 'Direct hit!';
+    launched = true; bird.vx = dx * 11.5; bird.vy = dy * 11.5; $('hint').textContent = 'Direct hit!';
   }
 });
 $('playBtn').addEventListener('click', () => show('levels'));
