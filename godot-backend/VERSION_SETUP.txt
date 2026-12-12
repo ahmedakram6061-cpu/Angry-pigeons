@@ -1,0 +1,3 @@
+Godot 4.7.1-stable Standard / Windows x86_64
+SQLite extension: godot-sqlite v4.9 (2shady4u)
+Do not use godot-sqlite v5.0-dev; it has breaking API changes.
