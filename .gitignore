@@ -1,0 +1,20 @@
+# Godot editor cache and imported assets
+.godot/
+.import/
+.export/
+
+# Local game databases and save files
+*.db
+*.sqlite
+*.sqlite3
+
+# Build outputs
+build/
+dist/
+exports/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
